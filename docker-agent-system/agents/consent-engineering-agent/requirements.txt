@@ -1,0 +1,31 @@
+# Consent Engineering Agent Requirements
+
+# Core LangChain/LangGraph
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+
+# Vector Store and RAG
+chromadb>=0.5.0
+openai>=1.0.0
+
+# Data Processing
+pydantic>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Async Support
+asyncio>=3.4.3
+aiohttp>=3.9.0
+
+# Utilities
+python-dotenv>=1.0.0
+python-dateutil>=2.8.0
+
+# Logging and Monitoring
+loguru>=0.7.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
